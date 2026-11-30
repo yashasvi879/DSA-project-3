@@ -1,0 +1,6 @@
+{
+  "name": "Link Prediction Workbench",
+  "description": "Undirected network link prediction using adjacency lists, Jaccard coefficient, and Katz score.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
